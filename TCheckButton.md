@@ -3,7 +3,8 @@
 При щелчке меняет свое состояние «нажато/отжато». 
 Может использоваться вместо переключателя. Состояние кнопки определяется свойством Check.
 
-![пример](img/demo.png)
+![demo](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/demo.png)
+
 
 ## Свойства
 *bool* **Check** -  
@@ -24,14 +25,13 @@
 *string* **ButtonType** -  
 тип кнопки - определяет набор изображений для нажатой/отжатой/недоступной кнопки.  
 Тип задается константой:
+Имя| Размер |нажато |отжато |недоступно
+--|--|:--:|:--:|:--:
+Default|16x16|![checkon.png](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/checkon.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/checkoff.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/checkdis.png)
+Switch|40x20|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/on.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/off.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/dis.png)
+YesNo|49x24|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/yesbtn.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/nobtn.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/yesnobtn.png) 
+Button|32x32|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/greenbtn.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/redbtn.png)|![](https://github.com/sinilga/FormComponents/blob/main/TCheckButton/img/disbtn.png) 
 
-<table>
-<tr><td>имя</td><td>размер</td><td>Нажато</td><td>Отжато</td><td>Недоступно</td></tr>
-<tr><td>Default</td><td>16x16</td><td><img src='img/checkon.png'></td><td><img src='img/checkoff.png'></td><td><img src='img/checkdis.png'></td></tr> 
-<tr><td>Switch</td><td>40x20</td><td><img src='img/on.png'></td><td><img src='img/off.png'></td><td><img src='img/dis.png'></td></tr> 
-<tr><td>YesNo</td><td>49x24</td><td><img src='img/yesbtn.png'></td><td><img src='img/nobtn.png'></td><td><img src='img/yesnobtn.png'></td></tr> 
-<tr><td>Button</td><td>32x32</td><td><img src='img/greenbtn.png'></td><td><img src='img/redbtn.png'></td><td><img src='img/disbtn.png'></td></tr> 
-</table>
 
 *number* **X**, **Y** -  
 положение кнопки на панели
