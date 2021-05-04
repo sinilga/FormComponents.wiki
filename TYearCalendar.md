@@ -58,5 +58,5 @@ function Форма_Load( form )
 end
 ```
 ## См. также
-- [демо форма](DemoFormCopy.cfc)
+- [демо форма](https://github.com/sinilga/FormComponents/blob/main/TYearCalendar/DemoFormCopy.cfc)
 
