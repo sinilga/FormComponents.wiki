@@ -1,7 +1,7 @@
 # FormComponents
 Модули ИСУБД CronosPro, реализующие различные элементы форм ввода.
 
-* [TCheckButton](https://github.com/FormComponents/wiki/TCheckButton)  
+* [TCheckButton](https://github.com/sinilga/FormComponents/wiki/TCheckButton)  
 Кнопка-переключатель с двумя состояниями. Представляет собой панель с размещенной внутри картинкой. 
 При щелчке меняет свое состояние «нажато/отжато». 
 Может использоваться вместо переключателя. Состояние кнопки определяется свойством Check.
